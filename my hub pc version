@@ -441,15 +441,17 @@ print("Clicked")
 end)
 Section:NewButton("last letter", "dominate nerds", function()
 
+
 local player = game.Players.LocalPlayer
 
+-- Create a notification
 game.StarterGui:SetCore("SendNotification", {
-    Title = "copied hard endings for custom suffix";
-    Text = "oed, aed, ced, x";
+    Title = "copied all hard endings for custom suffix";
+    Text = "oed, aed, ced, x...";
     Duration = 12; -- Duration in seconds
 })
 
-setclipboard("oed, aed, ced, x")
+setclipboard("oed, ving, ced, x, sb, ivy, ivi, vy, lyn, lyc, yg, ily, ili, ely, ary, nge, ela, ez, chy")
 
 
 task.spawn(function()
