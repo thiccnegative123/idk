@@ -460,7 +460,7 @@ game.StarterGui:SetCore("SendNotification", {
     Duration = 12; -- Duration in seconds
 })
 
-setclipboard("oed, ving, ced, x, sb, ivy, ivi, vy, lyn, lyc, lys,  yg, ily, ili, ely, ary, nge, ela, ez, chy, sd, hd, kw, abc")
+setclipboard("oed, ving, ced, x, sb, ivy, ivi, vy, lyn, lyc, lys,  yg, ily, ili, ely, ary, nge, ela, ez, chy, sd, hd, kw, abc, nz, kt, tze, osp")
 end)
 local Section = Tab:NewSection("my own script for games")
 Section:NewButton("lucky block battlegrounds", "FLING", function()
